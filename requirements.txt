@@ -1,0 +1,4 @@
+numpy>=1.20.0
+requests>=2.25.0
+jupyter>=1.0.0
+Pillow>=9.0.0  # ONLY for loading/saving images in Project 04
